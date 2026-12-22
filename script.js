@@ -13,17 +13,17 @@
  console.log("Booked for: " + day);
  console.log("Thank you, " + customerName + "!");
 
- let whatsAppMessage="Hi " + businessName + ", " + "I'm " + customerName +". " + "I'd like to book " + service 
+ let whatsappMessage="Hi " + businessName + ", " + "I'm " + customerName +". " + "I'd like to book " + service 
  + " on " + day + "." ;
 
- console.log("WhatsApp message: " + whatsAppMessage);
+ console.log("WhatsApp message: " + whatsappMessage);
  customerName="David";
  service="Move-out cleaning";
  price="KSh 5,000";
  day="Monday";
 
  
- whatsAppMessage="Hi " + businessName + ", " + "I'm " + customerName +". " + "I'd like to book " + service 
+ whatsappMessage="Hi " + businessName + ", " + "I'm " + customerName +". " + "I'd like to book " + service 
  + " on " + day + "." ;
 
  console.log("===== RECEIPT =====");
@@ -34,6 +34,6 @@
  console.log("Booked for: " + day);
  console.log("Thank you, " + customerName + "!");
 
- console.log("WhatsApp message: " + whatsAppMessage);
+ console.log("WhatsApp message: " + whatsappMessage);
 
 
