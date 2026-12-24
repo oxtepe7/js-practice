@@ -1,0 +1,14 @@
+console.log("===== USERNAME REPORT =====");
+let username="SamuelOtieno";
+console.log(`Username: ${username}`);
+console.log(`Length: ${username.length}`);
+console.log(`First character: ${username.charAt(0)}`);
+console.log(`Last character: ${username.charAt(11)}`);
+console.log(`Character at index 5: ${username.charAt(5)}`);
+console.log(`===== USERNAME REPORT =====`);
+username="Wanjiku";
+console.log(`Username: ${username}`);
+console.log(`Length: ${username.length}`);
+console.log(`First character: ${username.charAt(0)}`);
+console.log(`Last character: ${username.charAt(6)}`);
+console.log(`Character at index 5: ${username.charAt(5)}`);
